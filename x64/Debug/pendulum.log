@@ -1,0 +1,36 @@
+﻿  pendulum.cpp
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\constants.h(5,23): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'pendulum.cpp')
+  
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\constants.h(7,18): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'pendulum.cpp')
+  
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\constants.h(8,20): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'pendulum.cpp')
+  
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(14,25): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(14,18): warning C4244: 'argument': conversion from 'float' to 'unsigned int', possible loss of data
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(20,59): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(20,59): warning C4244:         with
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(20,59): warning C4244:         [
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(20,59): warning C4244:             T=float
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(20,59): warning C4244:         ]
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:         with
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:         [
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:             T=int
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:         ]
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:         and
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:         [
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:             T=float
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,63): warning C4244:         ]
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244: 'argument': conversion from 'T' to 'T', possible loss of data
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:         with
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:         [
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:             T=int
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:         ]
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:         and
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:         [
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:             T=float
+C:\Users\suwal\Desktop\Pendulum\pendulum\pendulum\pendulum.cpp(63,51): warning C4244:         ]
+  pendulum.vcxproj -> C:\Users\suwal\Desktop\Pendulum\pendulum\x64\Debug\pendulum.exe

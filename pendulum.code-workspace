@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "oop",
+			"path": "../../oop"
+		}
+	],
+	"settings": {}
+}

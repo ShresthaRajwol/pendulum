@@ -1,0 +1,2 @@
+﻿MSVCRT.lib(exe_main.obj) : error LNK2001: unresolved external symbol main
+C:\Users\suwal\Desktop\New folder\pendulum\x64\Release\pendulum.exe : fatal error LNK1120: 1 unresolved externals
